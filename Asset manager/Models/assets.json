@@ -1,0 +1,75 @@
+{
+  "name": "Heatington District Heating Grid",
+  "city": "Heatington",
+  "architecture": "Single district heating network",
+  "buildingCount": 1600,
+  "mapImagePath": "assets/images/grid_map.png",
+  "productionUnits": [
+    {
+      "id": "GB1",
+      "name": "Gas Boiler 1",
+      "imagePath": "assets/images/gas_boiler.jpg",
+      "producedHeatMW": 3.0,
+      "electricityMW": 0.0,
+      "productionCostDKK": 510,
+      "primaryEnergyRatio": 1.05,
+      "co2EmissionsKg": 132
+      
+    },
+    {
+      "id": "GB2",
+      "name": "Gas Boiler 2",
+      "imagePath": "assets/images/gas_boiler.jpg",
+      "producedHeatMW": 2.0,
+      "electricityMW": 0.0,
+      "productionCostDKK": 540,
+      "primaryEnergyRatio": 1.08,
+      "co2EmissionsKg": 134
+  
+    },
+    {
+      "id": "GB3",
+      "name": "Gas Boiler 3",
+      "imagePath": "assets/images/gas_boiler.jpg",
+      "producedHeatMW": 4.0,
+      "electricityMW": 0.0,
+      "productionCostDKK": 580,
+      "primaryEnergyRatio": 1.09,
+      "co2EmissionsKg": 136
+      
+    },
+    {
+      "id": "OB1",
+      "name": "Oil Boiler 1",
+      "imagePath": "assets/images/oil_boiler.jpg",
+      "producedHeatMW": 6.0,
+      "electricityMW": 0.0,
+      "productionCostDKK": 690,
+      "primaryEnergyRatio": 1.18,
+      "co2EmissionsKg": 147
+      
+    },
+    {
+      "id": "GM1",
+      "name": "Gas Motor 1",
+      "imagePath": "assets/images/gas_motor.jpg",
+      "producedHeatMW": 5.3,
+      "electricityMW": 3.9,
+      "productionCostDKK": 975,
+      "primaryEnergyRatio": 1.82,
+      "co2EmissionsKg": 227
+      
+    },
+    {
+      "id": "EB1",
+      "name": "Electric Boiler 1",
+      "imagePath": "assets/images/electric_boiler.jpg",
+      "producedHeatMW": 6.0,
+      "electricityMW": -6.0,
+      "productionCostDKK": 15,
+      "primaryEnergyRatio": 0.0,
+      "co2EmissionsKg": 0
+      
+    }
+  ]
+}

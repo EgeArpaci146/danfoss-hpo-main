@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../HPOLogic/HPOLogic.csproj" />
+  <Project Path="HeatProductionOptimization.csproj" />
+</Solution>
